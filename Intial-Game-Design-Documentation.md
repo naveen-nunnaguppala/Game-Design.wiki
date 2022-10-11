@@ -7,7 +7,7 @@ The next day everyone gets to know about the new comet as in news. So, the peopl
 Player must sneak in the outpost and tackle an alien to grab the armoury and should destroy the equipment which are assembling for the portal. <br>
 (References)<br>
 ### Level 2:
-<br>
+
 ### Mechanics:
 Player should aim to the head of the aliens to kill them<br>
 -	Aiming to the body will decrease the HP but it takes lots of ammo due to the body armour<br>
