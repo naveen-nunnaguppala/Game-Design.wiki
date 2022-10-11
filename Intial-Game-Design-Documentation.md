@@ -17,7 +17,7 @@ Player should aim to the head of the aliens to kill them<br>
 -	Two Modes- Day/Night<br>
 In Day – Sunlight affects them. So player should shoot the helmet to get them expose to the sunlight which will kill them.<br>
 In Night – Aliens have the sharp eyesight from dawn to sunrise. So player must play stealth. <br>
-###Main Character
+### Main Character
 Turns<br>
 Walk / Run / Crawl / Jump / Cover<br>
 Attack & Defense<br>
@@ -26,7 +26,7 @@ Man-made weapons<br>
 Weak armor<br>
 Throw grenades<br>
 Distracting Aliens<br>
-###Alien(ver 1.01)
+### Alien(ver 1.01)
 Turns<br>
 Body Armor<br>
 Normal HP<br>
@@ -35,7 +35,7 @@ Accurate Aiming<br>
 Cant Jump<br>
 Weak Helmet Shield<br>
 Can't survive in sunlight<br>
-###Alien(Ver 2.0)
+### Alien(Ver 2.0)
 Turns<br>
 Body Armor<br>
 High HP<br>
