@@ -44,6 +44,13 @@ Aliens with different AI Sensing abilities (In this prototype, aliens have the A
 Level 2 - Normal<br>
 Level 3 - Night<br>
 ## GAME WORLD
+![image](https://user-images.githubusercontent.com/62905743/204806534-3f4e9793-d61d-4eac-8aa1-d9d99300d5b1.png)
+![image](https://user-images.githubusercontent.com/62905743/204806741-81558a53-19fb-4846-86db-c69ebfaaac16.png)
+![image](https://user-images.githubusercontent.com/62905743/204807110-b10e6d3f-3b60-477e-a7bb-6684d22d1811.png)
+![image](https://user-images.githubusercontent.com/62905743/204807221-03b5f8a2-0d80-4f5f-9bc1-1553c6e9dd41.png)
+![image](https://user-images.githubusercontent.com/62905743/204807430-3e0d030d-7fc8-4001-86e4-e19bf4345955.png)
+
+
 ## CHARACTER
 ### ALIEN (VER 1.0)
 •	Turns
@@ -55,6 +62,7 @@ Level 3 - Night<br>
 •	Weak Helmet Shield
 •	Can’t survive in sunlight
 ### Reference Image
+![image](https://user-images.githubusercontent.com/62905743/204808479-b0863898-c384-4607-bf12-7f806a33b9de.png)
 
 
 ### ALIEN (VER 2.0)
@@ -68,6 +76,7 @@ Level 3 - Night<br>
 •	Can’t survive in sunlight
 •	Throws special cluster charges
 ### Reference Image
+![image](https://user-images.githubusercontent.com/62905743/204808576-b4a4f71d-c99b-4e7b-9ad8-438678bf00c7.png)
 
 ## MECHANICS
 ### RULES
@@ -105,11 +114,21 @@ Enemies will start moving towards the location in caution state (low walk speed)
 
 ## COMBAT
 ### Takedown System
-Player can takedown the enemy from back while he is in the range by pressing F
+Player can takedown the enemy from back while he is in the range by pressing F key
+![Screenshot (587)](https://user-images.githubusercontent.com/62905743/204810173-0cf5ad21-08c0-4e9b-bc81-23723dc4cb3b.png)
+![Screenshot (588)](https://user-images.githubusercontent.com/62905743/204810213-83716093-e33a-48e9-ad27-044b64ba5fe8.png)
+![Screenshot (589)](https://user-images.githubusercontent.com/62905743/204810225-7aed6c9c-67d9-44e8-bb06-6aca19498247.png)
+
 ### Shooting System
 Player can shoot the enemy and damage to kill them. 
+![Screenshot (579)](https://user-images.githubusercontent.com/62905743/204810303-4a2953b9-53c2-4cf2-aa33-fa71b0ea9ad0.png)
+![Screenshot (583)](https://user-images.githubusercontent.com/62905743/204810338-78a1532a-ffb9-44f4-aec3-fee81d6ecc9a.png)
+
 ### Cover System
 Player can take cover to hide from the enemies and can able to takedown from behind or shoot them.
+![Screenshot (584)](https://user-images.githubusercontent.com/62905743/204810368-d3722083-2be7-468d-aed8-167604460fb4.png)
+![Screenshot (585)](https://user-images.githubusercontent.com/62905743/204810385-b3615d73-e8f6-44b2-a5ca-018400936f90.png)
+
 ## LEVELS
 ### EASY
 In the playtesting prototype, there will be 3 types of gameplay modes namely Easy, Standard and Suicide Mode.<br>
@@ -122,4 +141,14 @@ It is totally in night environment and aliens have high accuracy while aiming an
 
 ## INTERFACE
 ### CONTROL SYSTEM
+Movement - W A S D<br>
+Jump - Space<br>
+Sprint - Left Shift<br>
+Crouch - C<br>
+Prone - Hold C<br>
+Fire - Left Mouse Button<br>
+Reload - R<br>
+Aim - Right Mouse Button<br>
+Cover - Q<br>
+Takedown - F<br>
 ## APPENDICES
