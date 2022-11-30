@@ -92,15 +92,25 @@ In Day – Sunlight affects them. So, player should shoot the helmet to get them
 ## Bullet Physics
 Bullet object (Sphere static mesh in the prototype) attached to the gun starting point. And implemented ProjectileMovement Component in the Bullet blueprint. 
 In the projectile settings, change the value of Initial speed and Max speed accordingly (In prototype it's 3000 for both parameters) and change the gravity value to effect the projectile motion of the bullets (In prototype it's 0)
+![image](https://user-images.githubusercontent.com/62905743/204813100-430e358f-ce34-4bd7-bb03-6d84111f3c95.png)
+![image](https://user-images.githubusercontent.com/62905743/204813144-4baea889-f40e-4d98-a5ed-3f8c768c050d.png)
 
 ## AI
 ### Enemy AI
 Implemented Patrolling State, Caution State and Chasing the player state in prototype.<br>
 Enemies can hear the player when the player sprint near them and if they walk or ran across the puddles and enter into the caution state and investigate the last sound position, If they able to see the player in that position they gonna chase the player or else the enemy will search for player for few seconds in all the directions and will go back to the patrol state.
+![image](https://user-images.githubusercontent.com/62905743/204812484-a1c4e9ef-9af8-422b-afa1-5f4e097cdf1c.png)
+![image](https://user-images.githubusercontent.com/62905743/204812588-f90cf179-c523-4030-a973-7120dc377b02.png)
+![image](https://user-images.githubusercontent.com/62905743/204812625-b269f2df-a60e-4eec-b9b5-acd9da7d821a.png)
+![image](https://user-images.githubusercontent.com/62905743/204812701-6b0efcd2-a4a9-458c-84d8-ca0379000f3c.png)
+
 ### AI Sight
 Enemies will start chasing player after they saw the player in their line of sight
+![image](https://user-images.githubusercontent.com/62905743/204812986-a73cbf73-b97a-4c95-8da8-45b8d421b5b1.png)
+
 ### AI Hearing
 Enemies will start moving towards the location in caution state (low walk speed) and when they see the player in their line of sight they gonna start chasing player.
+![image](https://user-images.githubusercontent.com/62905743/204813033-991e10f2-4146-4010-a699-44a649a5698a.png)
 
 ### ACTIONS
 •	Turns
@@ -140,6 +150,11 @@ It is timer mode for both the day & night environment and aliens AI sensing abil
 It is totally in night environment and aliens have high accuracy while aiming and AI sensing radius will be more so that the player have to be careful while sprinting or walking across the puddles
 
 ## INTERFACE
+### UI
+![image](https://user-images.githubusercontent.com/62905743/204813367-5bd72228-04d7-4843-8e22-91d4cda4a74d.png)
+![image](https://user-images.githubusercontent.com/62905743/204813407-63376157-949a-4efe-8eeb-195f496d17bd.png)
+![image](https://user-images.githubusercontent.com/62905743/204813548-61486a68-04c9-43f4-b1ca-00172bff4b69.png)
+
 ### CONTROL SYSTEM
 Movement - W A S D<br>
 Jump - Space<br>
@@ -151,4 +166,25 @@ Reload - R<br>
 Aim - Right Mouse Button<br>
 Cover - Q<br>
 Takedown - F<br>
+## Blueprints
+### Movement
+![image](https://user-images.githubusercontent.com/62905743/204811359-a8b54e12-7c79-4752-9aa2-34f97580328f.png)
+![image](https://user-images.githubusercontent.com/62905743/204811429-c3c7e32c-23f8-4b66-a410-64819938b26e.png)
+### Jump
+![image](https://user-images.githubusercontent.com/62905743/204811524-a7c5cc28-8f46-406a-aed5-0b99d91c1045.png)
+### Takedown
+![image](https://user-images.githubusercontent.com/62905743/204811633-f8c91ff9-62e0-4edc-acc5-8eb4195a5f37.png)
+![image](https://user-images.githubusercontent.com/62905743/204812232-b949210d-464f-408f-aab1-a6cc1df3a54e.png)
+
+### Fire & Reload
+![image](https://user-images.githubusercontent.com/62905743/204811731-f1a58fa1-93f6-4886-bbfb-8fe288594f47.png)
+![image](https://user-images.githubusercontent.com/62905743/204812094-5c039487-8938-4d7b-8b58-5f2ea3d12a09.png)
+![image](https://user-images.githubusercontent.com/62905743/204812162-2eb6180c-167f-498d-bd6d-088f415ea463.png)
+
+### Aim & Sprint
+![image](https://user-images.githubusercontent.com/62905743/204811857-d53426b0-d1d9-4b38-ba1f-db212de40640.png)
+### Crouch & Cover
+![image](https://user-images.githubusercontent.com/62905743/204811971-7dcadcae-dd49-4bee-9cd2-8de7713b8187.png)
+
 ## APPENDICES
+Animations from Unreal Engine marketplace
