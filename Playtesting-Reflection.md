@@ -1,21 +1,21 @@
 # Invasion Playtesting Reflection
-_### Procedure (same for all sessions):_ 
+### _Procedure (same for all sessions):_ 
 We told the playtesters that the game was an action game with some artificial intelligence (AI) elements and controls. I let them play through the game by themselves.
 
-_### Setup (same for all sessions):_
+### _Setup (same for all sessions):_
 The location will take place in a room. A computer, mouse, mousepad, keyboard and table will be used during the setup.
 ![WhatsApp Image 2022-11-30 at 3 17 18 PM](https://user-images.githubusercontent.com/62905743/204836754-f178a66e-5f2d-402e-a0b2-62b9648d03a4.jpeg)
 
 
 ## Session 1:
 This session will involve 1 player
-_### User:_
+### User:
 Heriot-Watt University student aged 24 years, who had so much interest in playing action adventure games.
-_### Pictures:_
+### Pictures:
 ![WhatsApp Image 2022-11-30 at 3 19 37 PM](https://user-images.githubusercontent.com/62905743/204837421-53f6212e-9577-44bf-ae84-e8f21130c928.jpeg)
 ![WhatsApp Image 2022-11-30 at 3 19 39 PM](https://user-images.githubusercontent.com/62905743/204837441-419283e7-3709-46f0-bc23-165a82bca0aa.jpeg)
 
-_### Observation Notes:_
+### Observation Notes:
 The animation of walking seems lagging as the movement of animation is fast compared to the character movement.
 _### Reflection:_
 I learned that the game has a lot of bugs that need to be fixed. As the animations are imported from the pre-rigged character from unreal engine marketplace. The animations are compatible for the engine version 4.27 and as I worked on the latest build version of unreal engine (5.1) there are some root bone differences in the mannequin rigging. So some of the animations looks somewhat different from the original one.
